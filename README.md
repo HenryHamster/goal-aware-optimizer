@@ -41,7 +41,7 @@ python replay.py runs/spot-ours.npz
 python train.py halfcheetah ours
 ```
 
-Methods: `ours`, `adam`, `sgdr`, `muon`, `l2_init`, `shrink_perturb`, `continual_backprop`, `upgd`, `trac`, `momo`, `drm`. Change x with `--target` and other settings with `--set '{"every": 1e6}'`. GPU physics is not fully repeatable, so the same seed can end differently and counts move by a few seeds.
+Methods: `ours`, `adam`, `sgdr`, `muon`, `l2_init`, `shrink_perturb`, `continual_backprop`, `upgd`, `trac`, `momo`, `drm`. Change x with `--target` and other settings with `--set '{"every": 1e6}'`. GPU physics is not fully repeatable, so counts move by a few seeds: running ours again with this code gave 26/32 on Spot and 44/64 on HalfCheetah.
 
 ## Files
 
