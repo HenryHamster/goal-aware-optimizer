@@ -1,0 +1,7 @@
+gymnasium==1.4.0
+jax[cuda12]==0.9.0
+mujoco==4.2.0
+mujoco-mjx==4.2.0
+mujoco-warp==4.2.0
+numpy==2.5.5
+warp-lang==1.20.1

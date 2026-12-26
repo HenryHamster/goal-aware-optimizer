@@ -1,0 +1,28 @@
+{
+  "spot": {
+    "ours": {"lr": 0.001, "every": 2e6},
+    "adam": {"lr": 0.0003},
+    "sgdr": {"lr": 0.001, "period": 2e6},
+    "muon": {"lr": 0.001, "muon_lr": 0.001},
+    "l2_init": {"lr": 0.001, "l2": 1e-4},
+    "shrink_perturb": {"lr": 0.001, "share": 0.01},
+    "continual_backprop": {"lr": 0.001, "rate": 1e-4},
+    "upgd": {"lr": 0.001, "noise": 0.001},
+    "trac": {"lr": 0.001},
+    "momo": {"lr": 0.01, "loss_scale": 0.01},
+    "drm": {"lr": 0.001, "every": 2e6, "max_keep": 0.9, "reset_noise": false}
+  },
+  "halfcheetah": {
+    "ours": {"lr": 0.001, "every": 2e6},
+    "adam": {"lr": 0.001},
+    "sgdr": {"lr": 0.001, "period": 2e6},
+    "muon": {"lr": 0.001, "muon_lr": 0.001},
+    "l2_init": {"lr": 0.001, "l2": 1e-6},
+    "shrink_perturb": {"lr": 0.001, "share": 0.0001},
+    "continual_backprop": {"lr": 0.001, "rate": 1e-4},
+    "upgd": {"lr": 0.001, "noise": 0.001},
+    "trac": {"lr": 0.001},
+    "momo": {"lr": 0.01, "loss_scale": 0.01},
+    "drm": {"lr": 0.001, "every": 2e6, "max_keep": 0.6, "reset_noise": true}
+  }
+}
